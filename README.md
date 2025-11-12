@@ -106,3 +106,7 @@ This project illustrates how applied AI techniques can support:
 └── README.md
 
 ````
+## Next Steps
+- Extend the model to include sentiment features from financial news and social media (NLP integration).
+- Deploy model for real-time prediction using FastAPI or Streamlit.
+- Extend Monte Carlo evaluation to multi-asset portfolio optimization.
